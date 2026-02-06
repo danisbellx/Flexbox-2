@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+    color: white;
+}
+
+.uno {
+    background-color: #236352;
+
+}
+
+.dos {
+    background-color: #318C74;
+}
+
+.tres {
+    background-color: #308972;
+}
+
+.cuatro {
+    background-color: #318C74;
+}
+
+.cinco {
+    background-color: #308972;
+}
+
+.seis {
+    background-color: #318C74;
+}
+
+.siete {
+    background-color: #308972;
+}
+
+.ocho {
+    background-color: #38A185;
+}
+
+.nueve {
+    background-color: #308972;
+}
+
+.diez {
+    background-color: #308972;
+}
